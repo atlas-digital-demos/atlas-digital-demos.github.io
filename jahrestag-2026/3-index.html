@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Unser Jahr · [Dein Datum]</title>
+<meta name="description" content="Ein Jahresrückblick.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Manrope:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-monogram">M<span class="amp">&</span>B</div>
+    <div class="preloader-line"><span id="preloaderBar"></span></div>
+    <div class="preloader-count" id="preloaderCount">0</div>
+    <div class="preloader-sub">ein Jahr in Momenten</div>
+  </div>
+</div>
+
+<!-- ===== FIXED GOLD GRAIN / VIGNETTE ===== -->
+<div class="grain" aria-hidden="true"></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-hero>Für Dich</p>
+    <h1 class="hero-title">
+      <span class="line" data-hero>Unser</span>
+      <span class="line italic" data-hero>Jahr</span>
+    </h1>
+    <p class="hero-date" data-hero>[Dein Jahrestags-Datum]</p>
+  </div>
+  <div class="hero-scrollhint" data-hero>
+    <span class="scrollhint-line"></span>
+    <span class="scrollhint-text">scrollen</span>
+  </div>
+</header>
+
+<!-- ===== INK-FILL STATEMENT ===== -->
+<section class="inkfill" id="inkfill">
+  <p class="inkfill-text" id="inkfillText">
+    Ein Jahr. Zwölf Monate. Hunderte kleine Momente, die zusammen etwas Großes ergeben haben. Das hier ist unser Rückblick, Stück für Stück, so wie wir es erlebt haben.
+  </p>
+</section>
+
+<!-- ===== KAPITEL-TIMELINE (horizontal) ===== -->
+<section class="chapters" id="chapters">
+  <div class="chapters-head">
+    <p class="section-eyebrow">Der Rückblick</p>
+    <h2 class="section-title">Zwölf <em>Kapitel</em></h2>
+  </div>
+  <div class="chapters-pin" id="chaptersPin">
+    <div class="chapters-track" id="chaptersTrack">
+
+      <!-- Kapitel-Karten: Inhalte sind PLATZHALTER und werden mit den echten Daten gefüllt -->
+      <article class="chapter-card" data-chapter="1">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 1</span></div>
+        <p class="chapter-month">Dezember <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Wie alles begann]</h3>
+        <p class="chapter-text">[Euer erster Moment: Ort, Datum, was passiert ist.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="2">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 2</span></div>
+        <p class="chapter-month">Januar <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="3">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 3</span></div>
+        <p class="chapter-month">Februar <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="4">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 4</span></div>
+        <p class="chapter-month">März <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="5">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 5</span></div>
+        <p class="chapter-month">April <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="6">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 6</span></div>
+        <p class="chapter-month">Mai <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="7">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 7</span></div>
+        <p class="chapter-month">Juni <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="8">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 8</span></div>
+        <p class="chapter-month">Juli <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="9">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 9</span></div>
+        <p class="chapter-month">August <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="10">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 10</span></div>
+        <p class="chapter-month">September <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="11">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 11</span></div>
+        <p class="chapter-month">Oktober <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card" data-chapter="12">
+        <div class="chapter-photo placeholder-photo"><span class="photo-note">Foto · Kapitel 12</span></div>
+        <p class="chapter-month">November <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">[Meilenstein]</h3>
+        <p class="chapter-text">[Moment, an den du dich gern erinnerst.]</p>
+      </article>
+
+      <article class="chapter-card chapter-card-final" data-chapter="13">
+        <p class="chapter-month">Dezember <span class="chapter-year">[Jahr]</span></p>
+        <h3 class="chapter-title">Heute. <em>Ein Jahr.</em></h3>
+        <p class="chapter-text">Und das Schönste kommt noch: weiter scrollen.</p>
+      </article>
+
+    </div>
+    <div class="chapters-progress"><span id="chaptersBar"></span></div>
+  </div>
+</section>
+
+<!-- ===== ZAHLEN ===== -->
+<section class="numbers" id="numbers">
+  <div class="number-item"><span class="number-value" data-count="365">0</span><span class="number-label">Tage</span></div>
+  <div class="number-item"><span class="number-value" data-count="12">0</span><span class="number-label">Monate</span></div>
+  <div class="number-item"><span class="number-value infinity">∞</span><span class="number-label">Momente</span></div>
+</section>
+
+<!-- ===== HOTEL-REVEAL ===== -->
+<section class="reveal" id="reveal">
+  <div class="reveal-pin" id="revealPin">
+    <div class="reveal-scene">
+      <p class="section-eyebrow reveal-eyebrow" id="revealEyebrow">Und heute …</p>
+      <h2 class="section-title reveal-title" id="revealTitle">Deine <em>Überraschung</em></h2>
+
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="ticket" id="ticket">
+          <div class="ticket-head">
+            <span class="ticket-brand">[Deine Überraschung]</span>
+            <span class="ticket-sub">[wird hier verraten]</span>
+          </div>
+          <div class="ticket-body">
+            <div class="ticket-row">
+              <div><span class="ticket-k">Von</span><span class="ticket-v">[Datum]</span></div>
+              <div><span class="ticket-k">Bis</span><span class="ticket-v">[Datum]</span></div>
+            </div>
+            <div class="ticket-row">
+              <div><span class="ticket-k">Wohin</span><span class="ticket-v">[Ort]</span></div>
+              <div><span class="ticket-k">Wo</span><span class="ticket-v">[Ort]</span></div>
+            </div>
+            <div class="ticket-note">[Details zur Überraschung kommen hier hin]</div>
+          </div>
+          <div class="ticket-perf" aria-hidden="true"></div>
+          <div class="ticket-foot"><span class="ticket-heart">♥</span> [Überraschung wartet auf uns]</div>
+        </div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap" id="envelopeFlap"></div>
+        <div class="envelope-seal" id="envelopeSeal">M<span>&</span>B</div>
+      </div>
+
+      <p class="reveal-caption" id="revealCaption">Pack es aus.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINALE ===== -->
+<section class="finale" id="finale">
+  <div class="finale-heart" id="finaleHeart">
+    <svg viewBox="0 0 100 92" width="72" height="66" aria-hidden="true">
+      <path d="M50 88 C20 62 4 44 4 27 C4 12 15 3 27 3 C37 3 45 9 50 19 C55 9 63 3 73 3 C85 3 96 12 96 27 C96 44 80 62 50 88 Z"
+        fill="none" stroke="url(#goldgrad)" stroke-width="2"/>
+      <defs>
+        <linearGradient id="goldgrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f5d67b"/><stop offset="1" stop-color="#b98a2f"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+  <h2 class="finale-title">Auf das <em>nächste</em> Jahr.</h2>
+  <p class="finale-note">[Deine persönlichen Zeilen kommen hier hin, ein kurzer Absatz in deinen Worten.]</p>
+  <p class="finale-sign">[Dein Name]</p>
+  <p class="finale-date">12.12.2026</p>
+</section>
+
+<footer class="footer">
+  <span>Mit Liebe gemacht</span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
